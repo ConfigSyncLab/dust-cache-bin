@@ -1,5 +1,5 @@
 {
-  "offset_list":[1,15,16,20],
+  "offset_list":[100,150,160,200],
   "retry_times":3,
   "delay_ms":8000
 }
